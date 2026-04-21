@@ -45,7 +45,7 @@ export const createUser = async (userProfile, email, password, conn) =>{
 
     console.log(userProfile);
 
-    const response = await fetch(`https://ais-simulated-legacy.onrender.com/api/students`, {
+    const response = await fetch(`http://localhost:3000/auth/register`, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
