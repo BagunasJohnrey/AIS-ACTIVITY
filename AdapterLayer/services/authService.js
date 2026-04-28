@@ -16,3 +16,4 @@ export const registerStudent = async (studentProfile) => {
 
     return await AuthAdapter.create(studentProfile);
 }
+

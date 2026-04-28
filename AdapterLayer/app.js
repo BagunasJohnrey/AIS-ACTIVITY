@@ -3,6 +3,7 @@ import 'dotenv/config.js';
 
 //Routers
 import authRoutes from "./routes/authRoutes.js";
+import profileRoutes from "./routes/studentProfileRoutes.js";
 
 //initialize the app
 const app = express();
@@ -27,6 +28,7 @@ try{
 }
 
 app.use('/auth', authRoutes);
+app.use('/profiles', profileRoutes);
 
 //if no request matches the endpoints from the user
 //This endpoint will send a 404 not found error to the client
